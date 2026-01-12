@@ -15,13 +15,13 @@ const FAQSection = () => {
   const faqs: FAQ[] = [
     {
       id: 1,
-      question: 'What is Gohoardings?',
+      question: 'What is Saatvik Living?',
       answer:
-        'Gohoardings is India\'s largest outdoor advertising agency that helps businesses reach their target audience through innovative and creative OOH advertising solutions. We provide comprehensive advertising services including billboards, transit media, digital displays, and more across major cities in India.',
+        'Saatvik Living is India\'s largest outdoor advertising agency that helps businesses reach their target audience through innovative and creative OOH advertising solutions. We provide comprehensive advertising services including billboards, transit media, digital displays, and more across major cities in India.',
     },
     {
       id: 2,
-      question: 'How do Advertisers benefit from Gohoardings?',
+      question: 'How do Advertisers benefit from Saatvik Living?',
       answer:
         'Advertisers benefit from our extensive network of premium advertising locations, transparent pricing, real-time campaign tracking, and dedicated support. We offer end-to-end solutions from planning to execution, ensuring maximum ROI for your advertising budget. Our data-driven approach helps target the right audience at the right locations.',
     },
@@ -35,7 +35,7 @@ const FAQSection = () => {
       id: 4,
       question: 'Best Advertising Agency in India',
       answer:
-        'Gohoardings stands out as one of the best advertising agencies in India due to our extensive network spanning major cities, competitive pricing, innovative solutions, and proven track record. We have successfully executed thousands of campaigns for clients across various industries, delivering measurable results and exceptional service quality.',
+        'Saatvik Living stands out as one of the best advertising agencies in India due to our extensive network spanning major cities, competitive pricing, innovative solutions, and proven track record. We have successfully executed thousands of campaigns for clients across various industries, delivering measurable results and exceptional service quality.',
     },
     {
       id: 5,
@@ -90,7 +90,7 @@ const FAQSection = () => {
               {/* Question Button */}
               <button
                 onClick={() => toggleFAQ(index)}
-                className="w-full flex items-center justify-between p-5 sm:p-6 text-left focus:outline-none focus:ring-2 focus:ring-gray-900 focus:ring-inset"
+                className="w-full flex items-center justify-between p-5 sm:p-6 text-left focus:outline-none focus:ring-2  focus:ring-inset"
                 aria-expanded={openIndex === index}
               >
                 <span className="text-base sm:text-lg font-semibold text-gray-900 pr-4">

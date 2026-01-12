@@ -4,7 +4,7 @@ import { Phone, Mail, MapPin, Facebook, Instagram, Twitter, Linkedin } from 'luc
 
 const Footer = () => {
   const quickLinks = [
-    { name: 'Login As Media Owner', href: '/media-owner-login' },
+    { name: 'Refund policy', href: '/refund-policy' },
     { name: 'Login As Advertiser', href: '/advertiser-login' },
     { name: 'Blog', href: '/blogs-2' },
     { name: 'About Us', href: '/about-us' },
@@ -138,7 +138,7 @@ const Footer = () => {
                   className="flex items-start gap-2 text-xs sm:text-sm text-gray-400 hover:text-white transition-colors duration-200 group"
                 >
                   <Mail className="w-4 h-4 flex-shrink-0 mt-0.5 group-hover:text-white" />
-                  <span className="break-all">info@gohoardings.com</span>
+                  <span className="break-all">info@sattvikliving.com</span>
                 </a>
               </li>
 

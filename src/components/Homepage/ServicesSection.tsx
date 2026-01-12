@@ -224,7 +224,7 @@ const ServicesCarousel = () => {
               <div className="md:col-span-2 flex justify-center md:justify-start">
                 <div className="w-20 h-20 lg:w-24 lg:h-24 relative flex-shrink-0">
                   <Image
-                    src="/party-emoji.png"
+                    src="/images/celebration.jpg"
                     alt="Celebration"
                     width={96}
                     height={96}
