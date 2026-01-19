@@ -1,9 +1,9 @@
-'use client';
+"use client";
 
-import { useState, useEffect } from 'react';
-import Link from 'next/link';
-import Image from 'next/image';
-import { X, Menu, ChevronDown } from 'lucide-react';
+import { useState, useEffect } from "react";
+import Link from "next/link";
+import Image from "next/image";
+import { X, Menu, ChevronDown } from "lucide-react";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -20,16 +20,16 @@ const Navbar = () => {
     };
 
     handleResize();
-    window.addEventListener('resize', handleResize);
-    return () => window.removeEventListener('resize', handleResize);
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
   }, []);
 
   // Prevent body scroll when mobile menu is open
   useEffect(() => {
     if (isOpen) {
-      document.body.style.overflow = 'hidden';
+      document.body.style.overflow = "hidden";
     } else {
-      document.body.style.overflow = 'unset';
+      document.body.style.overflow = "unset";
     }
   }, [isOpen]);
 
@@ -48,33 +48,33 @@ const Navbar = () => {
   };
 
   const navLinks = [
-    { name: 'Home', href: '/' },
-    { name: 'Who We Are', href: '/about-us' },
-    { name: 'Our Work', href: '/our-work' },
+    { name: "Home", href: "/" },
+    { name: "Who We Are", href: "/about-us" },
+    { name: "Our Work", href: "/our-work" },
     {
-      name: 'Solution',
-      href: '#',
+      name: "Solution",
+      href: "#",
       hasDropdown: true,
       dropdownItems: [
-        { name: 'OOH Advertising', href: '/ooh-advertising' },
-        { name: 'OOH Innovation', href: '/ooh-innovation' },
-        { name: 'LED Video Wall Screen', href: '/led-video-wall-screen' },
-        { name: 'Inshop Branding', href: '/print-branding' },
-        { name: 'Transit Media', href: '/transit-media' },
-        { name: 'Creative Desinging', href: '/creative-desinging' },
-        { name: 'Social Media Marketing', href: '/social-media-marketing' },
-        { name: 'Digital Marketing', href: '/digital-marketing' },
-        { name: 'Video Production & Photography', href: '/video-production' },
-        { name: 'Public Relation', href: '/public-relation' },
-        { name: 'Events', href: '/events' },
-        { name: 'Radio/TVC', href: '/radio-tvc' },
-        { name: 'Movie Promotion', href: '/movie-promotion' },
+        { name: "OOH Advertising", href: "/ooh-advertising" },
+        { name: "OOH Innovation", href: "/ooh-innovation" },
+        { name: "LED Video Wall Screen", href: "/led-video-wall-screen" },
+        { name: "Inshop Branding", href: "/print-branding" },
+        { name: "Transit Media", href: "/transit-media" },
+        { name: "Creative Desinging", href: "/creative-desinging" },
+        { name: "Social Media Marketing", href: "/social-media-marketing" },
+        { name: "Digital Marketing", href: "/digital-marketing" },
+        { name: "Video Production & Photography", href: "/video-production" },
+        { name: "Public Relation", href: "/public-relation" },
+        { name: "Events", href: "/events" },
+        { name: "Radio/TVC", href: "/radio-tvc" },
+        { name: "Movie Promotion", href: "/movie-promotion" },
       ],
     },
-    { name: 'Clients', href: '/clients' },
-    { name: 'Blogs', href: '/blogs-2' },
-    { name: 'Careers', href: '/careers' },
-    { name: 'Contact Us', href: '/contact-us' },
+    { name: "Clients", href: "/clients" },
+    { name: "Blogs", href: "/blogs-2" },
+    { name: "Careers", href: "/careers" },
+    { name: "Contact Us", href: "/contact-us" },
   ];
 
   return (
@@ -146,7 +146,11 @@ const Navbar = () => {
               className="text-gray-700 hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-gray-300 rounded-lg p-2"
               aria-label="Toggle menu"
             >
-              {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {isOpen ? (
+                <X className="w-6 h-6" />
+              ) : (
+                <Menu className="w-6 h-6" />
+              )}
             </button>
           </div>
         </div>
@@ -163,7 +167,7 @@ const Navbar = () => {
       {/* Mobile Menu Sidebar */}
       <div
         className={`fixed top-0 left-0 h-full w-64 bg-white shadow-xl z-50 transform transition-transform duration-300 ease-in-out lg:hidden ${
-          isOpen ? 'translate-x-0' : '-translate-x-full'
+          isOpen ? "translate-x-0" : "-translate-x-full"
         }`}
       >
         <div className="flex flex-col h-full">
@@ -198,14 +202,14 @@ const Navbar = () => {
                       <span className="font-medium">{link.name}</span>
                       <ChevronDown
                         className={`w-4 h-4 transition-transform duration-200 ${
-                          isDropdownOpen ? 'rotate-180' : ''
+                          isDropdownOpen ? "rotate-180" : ""
                         }`}
                       />
                     </button>
                     {/* Mobile Dropdown Items */}
                     <div
                       className={`overflow-hidden transition-all duration-300 ease-in-out ${
-                        isDropdownOpen ? 'max-h-96' : 'max-h-0'
+                        isDropdownOpen ? "max-h-96" : "max-h-0"
                       }`}
                     >
                       <div className="bg-gray-50">
